@@ -30,3 +30,5 @@ Tomás Fiorentini: <https://github.com/tomas-fiorentini/Modulo-1-TyHM1>
 Francisco Bazan: <https://github.com/FranBazan11/modulo_1>
 
 Milagros Mattolini: <https://github.com/mattolinimilagros-code/modulo1>
+
+Nahuel Toci: <https://github.com/Nahuell13/Modulo_1>
