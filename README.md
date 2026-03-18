@@ -32,3 +32,5 @@ Milagros Mattolini: <https://github.com/mattolinimilagros-code/modulo1>
 Renzo Tacchini: <https://github.com/RTacchini/Modulo_1.git>
 
 Juan Francisco Bazan Carrizo <https://github.com/FranBazan11/modulo_1.git>
+
+Nahuel Toci <https://github.com/Nahuell13/Modulo_1>
